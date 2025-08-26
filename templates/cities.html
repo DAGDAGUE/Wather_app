@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootswatch/5.3.2/morph/bootstrap.min.css" integrity="sha512-rYFa4XJ/kpj/fF890UxkDkDBNwfCiWZNp7+oqbgQkw+ncbiaGYk0Hz3pNMeBJ7GR0p66VOZz50NY3RXln2CcTA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <header>
+        <h1><i>Choose your city:</i></h1>
+    </header>
+
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+        {% for city in cities %}
+        <a href="/cities/{{ city }}">
+            <div class="col">
+                <div class="card">
+                    <div class="card-body">
+                        <h2>{{ city }}</h2>
+                    </div>
+                </div>
+            </div>
+        </a>    
+    {% endfor %}
+    </div>
+
+</body>
+</html>
+
+<style>
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+}
+.card:hover {
+        background-color: #d7d6d6; 
+        transition: background-color 0.3s ease; 
+    }
+</style>
